@@ -311,8 +311,8 @@ importers:
         specifier: ^5.2.0
         version: 5.3.0
       '@remix-run/node-fetch-server':
-        specifier: ^0.13.0
-        version: 0.13.3
+        specifier: ^1.0.0
+        version: 1.1.0
       isbot:
         specifier: ^5.1.25
         version: 5.1.43
@@ -2190,8 +2190,8 @@ packages:
       typescript:
         optional: true
 
-  '@remix-run/node-fetch-server@0.13.3':
-    resolution: {integrity: sha512-UfjOXed/DQteaM5VyTfqTeGpHwyL2J5aoRGY6cydip4tt1ehNNeSwuXCC7AEGE0RWBs/7bgKxYkL/B/+UDe4AA==}
+  '@remix-run/node-fetch-server@1.1.0':
+    resolution: {integrity: sha512-sNE3nIfTI3eUI30uxfNk6Ed9Tb+spmvBFO4vWCExVxgI62r+5uJR0dE1cx2AYu4rfsq5Smq7NtPRYu+XPB0aug==}
 
   '@remix-run/node@2.17.5':
     resolution: {integrity: sha512-CwOUCDJqh9o8r/n5N1l+vz4Jh7DFU52/jo7MN56+OL9gM+14aQKdq1aLAh+4V6GuI/qtki9PPk02GmULimmDkw==}
@@ -11515,7 +11515,7 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  '@remix-run/node-fetch-server@0.13.3': {}
+  '@remix-run/node-fetch-server@1.1.0': {}
 
   '@remix-run/node@2.17.5(typescript@5.9.3)':
     dependencies:
