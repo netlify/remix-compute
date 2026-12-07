@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@netlify/edge-functions':
-        specifier: ^3.0.6
-        version: 3.0.8
+        specifier: ^4.0.4
+        version: 4.0.4
       isbot:
         specifier: ^5.0.0
         version: 5.1.43
@@ -305,8 +305,8 @@ importers:
   packages/vite-plugin-react-router:
     dependencies:
       '@netlify/edge-functions':
-        specifier: ^3.0.6
-        version: 3.0.8
+        specifier: ^4.0.4
+        version: 4.0.4
       '@netlify/functions':
         specifier: ^5.2.0
         version: 5.3.0
@@ -1695,6 +1695,10 @@ packages:
     resolution: {integrity: sha512-ml1oCDsRTTRmZS2nUj8XRD1b6+foEiZT3lPk7qQ4nv/jnxylHJ20ooPzPDH+cJmGjXFrMeR14/91W1o6D2ftBg==}
     engines: {node: '>=18.0.0'}
 
+  '@netlify/edge-functions@4.0.4':
+    resolution: {integrity: sha512-OGPI1E8hjKcmXejKvzf/t7KQAcZjS1YqNujL9sohLC3iD2kWu8I0p0Athgk4lGjvner4BWegqBfuYLaPL5RveQ==}
+    engines: {node: '>=22.12.0'}
+
   '@netlify/eslint-config-node@7.0.1':
     resolution: {integrity: sha512-4xAE0lM3BaVOZu1Oil5Yy1FsiYjZwNS/uwE+4fY61Buuyv3An16mC9LbNCxQ5EFzo3g7U2SRyZdGBHM6ACRLpw==}
     engines: {node: '>=16.0.0'}
@@ -1859,6 +1863,10 @@ packages:
   '@netlify/types@2.8.0':
     resolution: {integrity: sha512-8/g0Pt6y6wXj5Ia5eeYLiXhRfWeqZXGXpGFeCiiQdUOem+FPtXdA4+YdGxqzWc7D0AvptKSO01KGeeVWHSu8Kg==}
     engines: {node: ^18.14.0 || >=20}
+
+  '@netlify/types@3.3.1':
+    resolution: {integrity: sha512-LwPy3VpwMTETniJEgLr67yP8Rt8eORZaQ/NwVXhOOkv9q1F2SANSoJbfkhEmyLpwQ/aoPTAi0bULBDlFHXwEQA==}
+    engines: {node: '>=22.12.0'}
 
   '@netlify/zip-it-and-ship-it@14.7.1':
     resolution: {integrity: sha512-In1BkoGFct5tid87oPTkTsITXrgUElgKDKzEmtxlezA4Oo95t2Gnv5m3IRVbI6eRcp3uygahxQPv/J8meX+n1Q==}
@@ -10664,6 +10672,10 @@ snapshots:
     dependencies:
       '@netlify/types': 2.8.0
 
+  '@netlify/edge-functions@4.0.4':
+    dependencies:
+      '@netlify/types': 3.3.1
+
   '@netlify/eslint-config-node@7.0.1(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@babel/core': 7.29.7
@@ -10902,6 +10914,8 @@ snapshots:
       mime-types: 3.0.2
 
   '@netlify/types@2.8.0': {}
+
+  '@netlify/types@3.3.1': {}
 
   '@netlify/zip-it-and-ship-it@14.7.1(rollup@4.62.0)(supports-color@10.2.2)':
     dependencies:
