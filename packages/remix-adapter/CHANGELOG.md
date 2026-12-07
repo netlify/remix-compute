@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.0.1](https://github.com/netlify/remix-compute/compare/remix-adapter-v3.0.0...remix-adapter-v3.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @netlify/functions to v6 ([#729](https://github.com/netlify/remix-compute/issues/729)) ([923d0de](https://github.com/netlify/remix-compute/commit/923d0de3b13e83272d69058eafe4b469664b3de8))
+
 ## [3.0.0](https://github.com/netlify/remix-compute/compare/remix-adapter-v2.7.0...remix-adapter-v3.0.0) (2026-02-25)
 
 

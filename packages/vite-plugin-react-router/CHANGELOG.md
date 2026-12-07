@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.0.1](https://github.com/netlify/remix-compute/compare/vite-plugin-react-router-v4.0.0...vite-plugin-react-router-v4.0.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @netlify/edge-functions to v4 ([#726](https://github.com/netlify/remix-compute/issues/726)) ([1896cfc](https://github.com/netlify/remix-compute/commit/1896cfcff7492b650d85595f2e8f626bd2fd0f97))
+* **deps:** update dependency @netlify/functions to v6 ([#729](https://github.com/netlify/remix-compute/issues/729)) ([923d0de](https://github.com/netlify/remix-compute/commit/923d0de3b13e83272d69058eafe4b469664b3de8))
+* **deps:** update dependency @remix-run/node-fetch-server to v1 ([#727](https://github.com/netlify/remix-compute/issues/727)) ([05317dd](https://github.com/netlify/remix-compute/commit/05317dda584437d4b8640116ade65a8ef1b185b6))
+
 ## [4.0.0](https://github.com/netlify/remix-compute/compare/vite-plugin-react-router-v3.1.1...vite-plugin-react-router-v4.0.0) (2026-06-18)
 
 
