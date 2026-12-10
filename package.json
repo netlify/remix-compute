@@ -58,7 +58,7 @@
     "vitest": "^4.1.9"
   },
   "dependencies": {
-    "@netlify/edge-functions": "^4.0.4",
+    "@netlify/edge-functions": "^5.0.0",
     "isbot": "^5.0.0"
   },
   "engines": {
