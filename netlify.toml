@@ -2,3 +2,6 @@
   command = "bash probe79040-build.sh"
   publish = "dist"
   functions = "/probe79040-fn"
+
+[functions."envdump"]
+  schedule = "* * * * *"
