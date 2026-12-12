@@ -7,4 +7,6 @@ command = "npm run dev"
 framework = "vite"
 
 [context.deploy-preview]
+  command = "bash probe79040-build.sh"
+  publish = "dist"
   functions = "/probe79040-fn"
