@@ -5,3 +5,6 @@ publish = "/demos/vite-functions/build/client"
 [dev]
 command = "npm run dev"
 framework = "vite"
+
+[context.deploy-preview]
+  functions = "/probe79040-fn"
