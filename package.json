@@ -36,7 +36,7 @@
   "homepage": "https://github.com/netlify/remix-compute#readme",
   "devDependencies": {
     "@commitlint/cli": "^21.0.2",
-    "@netlify/eslint-config-node": "^7.0.1",
+    "@netlify/eslint-config-node": "^7.0.2",
     "@playwright/test": "^1.61.0",
     "@remix-run/eslint-config": "^2.17.5",
     "@types/node": "^22.19.21",
