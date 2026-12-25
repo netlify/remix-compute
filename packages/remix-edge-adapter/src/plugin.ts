@@ -175,7 +175,7 @@ export function netlifyPlugin(options: NetlifyPluginOptions = {}): Plugin {
           // NOTE: the below is making various assumptions about the Remix Vite plugin's
           // implementation details:
           // https://github.com/remix-run/remix/blob/cc65962b1a96d1e134336aa9620ef1dad7c5efb1/packages/remix-dev/vite/plugin.ts#L1149-L1168
-          // TODO(serhalp) Stop making these assumptions or assert them explictly.
+          // TODO(serhalp) Stop making these assumptions or assert them explicitly.
           // TODO(serhalp) Unless I'm misunderstanding something, we should only need to *replace*
           // the default Remix Vite SSR entrypoint, not add an additional one.
           if (typeof config.build?.rollupOptions?.input === 'string') {
